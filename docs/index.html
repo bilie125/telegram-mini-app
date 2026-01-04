@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Загрузка глав</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+<div class="card">
+    <h2 id="title">📘 Загрузка глав</h2>
+
+    <div class="row">
+        <input type="number" id="start" placeholder="Начальная глава">
+        <input type="number" id="end" placeholder="Конечная глава">
+    </div>
+
+    <div class="formats">
+        <label><input type="checkbox" id="txt" checked> TXT</label>
+        <label><input type="checkbox" id="epub" checked> EPUB</label>
+    </div>
+
+    <div class="limits" id="limits"></div>
+
+    <button onclick="send()">📥 Получить</button>
+
+    <div class="progress hidden" id="progressBox">
+        <div class="progress-text" id="progressText"></div>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
