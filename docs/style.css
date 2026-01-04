@@ -1,0 +1,98 @@
+:root {
+    --bg: var(--tg-theme-bg-color);
+    --text: var(--tg-theme-text-color);
+    --hint: var(--tg-theme-hint-color);
+    --button: var(--tg-theme-button-color);
+    --button-text: var(--tg-theme-button-text-color);
+    --card: var(--tg-theme-secondary-bg-color);
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+    padding: 16px;
+}
+
+.card {
+    background: var(--card);
+    padding: 16px;
+    border-radius: 14px;
+}
+
+h2 {
+    margin-bottom: 12px;
+}
+
+.row {
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.formats {
+    margin: 12px 0;
+    display: flex;
+    gap: 20px;
+}
+
+.formats label {
+    font-size: 16px;
+}
+
+.limits {
+    font-size: 14px;
+    color: var(--hint);
+    margin-bottom: 12px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: none;
+    background: var(--button);
+    color: var(--button-text);
+    font-size: 17px;
+    cursor: pointer;
+}
+
+button:active {
+    background: #16a34a;
+}
+
+/* Прогрессбар */
+.progress {
+    margin-top: 14px;
+}
+
+.progress-bar {
+    background: var(--bg);
+    border-radius: 10px;
+    overflow: hidden;
+    height: 10px;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--button);
+    transition: width 0.3s;
+}
+
+.progress-text {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.hidden {
+    display: none;
+}
